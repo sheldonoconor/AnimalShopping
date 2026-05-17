@@ -1,0 +1,17 @@
+.cart-list {
+    gap: 4px;
+    display: flex;
+    flex-direction: column;
+    padding-inline: 5px;
+}
+
+.cart-summary-card {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.empty-cart-summary {
+    display: flex;
+    align-items: center;
+}

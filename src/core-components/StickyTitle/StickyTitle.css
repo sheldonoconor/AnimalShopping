@@ -1,0 +1,19 @@
+.sticky-title {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    padding: 8px 16px;
+    border-bottom: 2px solid #eaeaea;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title-header {
+    font-size: 2rem !important;
+}
+
+.actions-container {
+    gap: 4px;
+}
